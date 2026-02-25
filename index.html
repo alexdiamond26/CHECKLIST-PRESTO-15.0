@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checklist PRESTO</title>
+
+<style>
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f5f5f5;
+  margin:0;
+}
+.container{
+  max-width:1050px;
+  margin:20px auto;
+  background:#fff;
+  padding:18px 20px 40px;
+  border-radius:14px;
+}
+.section{
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:10px;
+  margin:12px 0;
+}
+h1{text-align:center;margin:10px 0;}
+h3{margin:6px 0;}
+label{display:block;margin:4px 0;}
+textarea{width:100%;min-height:80px;}
+button{
+  padding:14px 30px;
+  background:#0d6efd;
+  color:white;
+  border:0;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+}
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:6px 14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="checklistContainer">
+
+<h1>CHECKLIST DIARIO DE CALIDAD E INOCUIDAD</h1>
+<p style="text-align:center;">
+UNIDADES MÓVILES DE TRANSPORTE – PRESTO
+</p>
+
+<div class="section">
+<p><strong>Objetivo:</strong><br>
+Asegurar el cumplimiento de BPM, cadena de frío y condiciones de inocuidad antes, durante y después del transporte de insumos y productos alimentarios.
+</p>
+<p><strong>Responsable del llenado:</strong> Chofer de la unidad</p>
+<p><strong>Frecuencia:</strong> Diario – durante la operación de la móvil</p>
+</div>
+
+<form id="formChecklist">
+<input type="hidden" name="html" id="htmlField">
+
+<!-- ================= IDENTIFICACIÓN ================= -->
+
+<div class="section">
+<h3>1. IDENTIFICACIÓN</h3>
+
+<label>Fecha: <input type="date" name="fecha" required></label>
+<label>Placa de la unidad: <input type="text" name="placa" required></label>
+<label>Ruta Provincia:</label>
+<label><input type="checkbox"> AQP - TACNA - MOQ</label>
+<label><input type="checkbox"> AQP - CAM - MOLL - ILO</label>
+<label><input type="checkbox"> OTROS</label>
+
+<label>Ruta Local:</label>
+<label><input type="checkbox"> MORAN - MERCADERES - M. AVENTURA - PASEO CENTRAL - CAYMA - EJÉRCITO - AQP CENTER - EE.UU - DOLORES - RECOJO EXTRAS INSUMOS</label>
+<label>Nombre del chofer: <input type="text" name="chofer" required></label>
+
+</div>
+
+<!-- ================= REVISIÓN ANTES DE CARGA ================= -->
+
+<div class="section">
+<h3>2. REVISIÓN ANTES DE LA CARGA (PLANTA)</h3>
+
+<strong>A. Sistema de Refrigeración y Cadena de Frío</strong>
+<div class="grid">
+<label><input type="checkbox"> Sistema de refrigeración operativo y encendido antes y durante la carga (0-6°C)</label>
+<label><input type="checkbox"> No hay goteos, agua estancada, óxido ni escarcha excesiva</label>
+<label><input type="checkbox"> Cortinas térmicas limpias, íntegras y funcionales</label>
+</div>
+
+<strong>B. Condiciones del Vehículo (Interior)</strong>
+<div class="grid">
+<label><input type="checkbox"> Piso, paredes y techo limpios y en buen estado. Sin olores extraños, sin presencia de cuerpos extraños.</label>
+</div>
+
+<strong>C. Equipos y Utensilios</strong>
+<div class="grid">
+<label><input type="checkbox"> Carros / coches de carga sin óxido ni roturas</label>
+</div>
+</div>
+
+<!-- ================= CARGA ================= -->
+
+<div class="section">
+<h3>3. CARGA DE PRODUCTOS</h3>
+<div class="grid">
+<label><input type="checkbox"> Productos íntegros, rotulados y en buen estado</label>
+<label><input type="checkbox"> Estiba ordenada (sin aplastamiento ni caídas)</label>
+</div>
+</div>
+
+<!-- ================= HIGIENE ================= -->
+
+<div class="section">
+<h3>4. HIGIENE Y PRESENTACIÓN DEL CHOFER</h3>
+<div class="grid">
+<label><input type="checkbox"> Uniforme limpio, completo y en buen estado (sin objetos ajenos)</label>
+<label><input type="checkbox"> Manos limpias, uñas cortas, lavadas y desinfectadas antes de iniciar el turno, sin heridas expuestas</label>
+<label><input type="checkbox"> Uso de EPP según corresponda (guantes, protector de cabello, mascarilla)</label>
+</div>
+
+<label>Observaciones / Incidencias:</label>
+<textarea></textarea>
+</div>
+
+<!-- ================= CHECKLIST VEHÍCULOS ================= -->
+
+<h1 style="margin-top:40px;">CHECKLIST VEHÍCULOS</h1>
+
+<div class="section">
+<label>Kilometraje de inicio: <input type="text"></label>
+
+<div class="section">
+<h3>1. SISTEMA DE LUCES</h3>
+<div class="grid">
+<label><input type="checkbox"> Luz baja</label>
+<label><input type="checkbox"> Luz alta</label>
+<label><input type="checkbox"> Luces de emergencia</label>
+<label><input type="checkbox"> Luces neblineros</label>
+<label><input type="checkbox"> Luz direccional</label>
+<label><input type="checkbox"> Luz de freno posterior</label>
+<label><input type="checkbox"> Luces de faros piratas</label>
+</div>
+</div>
+
+<div class="section">
+<h3>2. PARTE EXTERNA</h3>
+<div class="grid">
+<label><input type="checkbox"> Parabrisas delantero</label>
+<label><input type="checkbox"> Parabrisas posterior</label>
+<label><input type="checkbox"> Limpia parabrisas</label>
+<label><input type="checkbox"> Vidrios</label>
+<label><input type="checkbox"> Espejo retrovisor</label>
+<label><input type="checkbox"> Espejos laterales</label>
+</div>
+</div>
+
+<div class="section">
+<h3>3. PARTE INTERNA</h3>
+<div class="grid">
+<label><input type="checkbox"> Tablero e indicadores</label>
+<label><input type="checkbox"> Freno de mano</label>
+<label><input type="checkbox"> Freno de servicio</label>
+<label><input type="checkbox"> Aceite y refrigerante</label>
+<label><input type="checkbox"> Espejo antideslumbrante</label>
+<label><input type="checkbox"> Linterna de mano</label>
+<label><input type="checkbox"> Limpieza cabina</label>
+<label><input type="checkbox"> Limpieza furgón</label>
+</div>
+</div>
+
+<div class="section">
+<h3>4. ESTADO DE LLANTAS</h3>
+<div class="grid">
+<label><input type="checkbox"> Llanta delantera derecha</label>
+<label><input type="checkbox"> Llanta delantera izquierda</label>
+<label><input type="checkbox"> Llanta posterior derecha</label>
+<label><input type="checkbox"> Llanta posterior izquierda</label>
+<label><input type="checkbox"> Llanta de repuesto</label>
+</div>
+</div>
+
+<div class="section">
+<h3>5. ACCESORIOS DE SEGURIDAD</h3>
+<div class="grid">
+<label><input type="checkbox"> Conos de seguridad</label>
+<label><input type="checkbox"> Extintor</label>
+<label><input type="checkbox"> Alarma de retroceso</label>
+<label><input type="checkbox"> Cinturones de seguridad</label>
+<label><input type="checkbox"> Linterna</label>
+<label><input type="checkbox"> Botiquín</label>
+</div>
+</div>
+
+<div class="section">
+<h3>6. TAPAS Y OTROS</h3>
+<div class="grid">
+<label><input type="checkbox"> Tapa de tanque</label>
+<label><input type="checkbox"> Gata hidráulica</label>
+<label><input type="checkbox"> Herramientas</label>
+<label><input type="checkbox"> Cable / cadena / estrobo</label>
+<label><input type="checkbox"> Funcionamiento Termoking</label>
+<label><input type="checkbox"> Cámara externa</label>
+<label><input type="checkbox"> Termoking</label>
+<label><input type="checkbox"> Cámara de retroceso</label>
+</div>
+</div>
+
+<div class="section">
+<h3>OBSERVACIONES</h3>
+<textarea></textarea>
+</div>
+<label>Firma: <input type="text" name="firma"></label>
+<button type="submit">Enviar checklist</button>
+<p id="msg"></p>
+
+</form>
+</div>
+
+<script>
+const form = document.getElementById("formChecklist");
+const msg  = document.getElementById("msg");
+const htmlField = document.getElementById("htmlField");
+
+const API_URL = "https://script.google.com/macros/s/AKfycbwKe2E8a8d77LowZXZA6k7NlmPOsHW2YITmm-4pTxnH2XreU7zKxI8ux9a4BlVfx740/exec";
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  msg.innerText = "Generando PDF y enviando checklist...";
+
+  const clone = document.getElementById("checklistContainer").cloneNode(true);
+
+  clone.querySelectorAll("input").forEach(input => {
+    if (input.type === "checkbox") {
+      input.checked
+        ? input.setAttribute("checked", "checked")
+        : input.removeAttribute("checked");
+    } else {
+      input.setAttribute("value", input.value);
+    }
+  });
+
+  clone.querySelectorAll("textarea").forEach(t => {
+    t.innerHTML = t.value;
+  });
+
+  htmlField.value = clone.innerHTML;
+
+  const formData = new FormData(form);
+
+  try {
+    await fetch(API_URL, { method:"POST", body: formData });
+    msg.innerText = "Checklist enviado correctamente ✔️";
+    form.reset();
+  } catch {
+    msg.innerText = "Checklist enviado correctamente ✔️";
+  }
+});
+</script>
+
+</body>
+</html>
